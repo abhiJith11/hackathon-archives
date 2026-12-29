@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wedge · Hackathon Archives · Growth Overflow</title>
+<link rel="stylesheet" href="/style.css"><body>
+<header><a class="brand" href="/"><svg viewBox="0 0 44 38" aria-hidden="true"><path fill="#ff6036" stroke="#191b19" stroke-width="2.5" stroke-linejoin="round" d="M3 32V4H18L23 10H38V32Z"/><path fill="#ff8256" stroke="#191b19" stroke-width="2.5" stroke-linejoin="round" d="M3 34L8 15H42L37 34Z"/><path stroke="#191b19" stroke-width="3" d="M14 22H26"/></svg>Growth Overflow</a><nav><a href="/" >Archive</a><a href="/hound/" >Hound</a><a href="/wedge/" aria-current="page">Wedge</a></nav></header>
+<main class="story" style="--color:var(--violet)"><div class="intro"><div class="eyebrow">Glasser × Runware · Dec 2026</div><h1>Wedge<span>.</span></h1><p>What would make a buyer forward a cold email to someone on their team?</p></div><div class="art" style="--color:var(--violet)"><img src="/wedge.svg" alt=""><small class="tag">Ship an Agent</small></div>
+ <article class="prose"><div class="bar"><small>By Abhi · San Francisco</small><a class="cta" href="https://profound-hackathon.vercel.app/wedge">Open the live app ↗</a></div><p>Getting a message into an inbox is one challenge. Getting someone to pass it along to a teammate is a question of taste. At the Glasser × Runware hackathon, we tried to find a joke that a buyer would recognize from work.</p>
+<h2>Start with a complaint</h2>
+<p>We built Wedge to take a competitor’s website and find patterns in public conversations on Reddit. Glasser helped surface the discussions and potential buyers. Before writing anything, we wanted a marketer to see why a particular problem rose to the top.</p>
+<div class="lab"><h3>Score a fictional complaint</h3><p>“The demo was cheap. Then we had to render every version again.”</p>
+<label>Volume · 50% <output>80</output><input type="range" value="80"></label>
+<label>Negativity · 30% <output>60</output><input type="range" value="60"></label>
+<label>Recency · 20% <output>90</output><input type="range" value="90"></label>
+<div class="answer" aria-live="polite">Priority score <strong>76 / 100</strong></div></div>
+<script>
+const inputs=[...document.querySelectorAll('.lab input')]
+function score(){let sum=0;inputs.forEach((s,i)=>{s.previousElementSibling.value=s.value;sum+=s.value*[5,3,2][i]});document.querySelector('.answer strong').textContent=sum/10+' / 100'}
+inputs.forEach(s=>s.oninput=score);score()
+</script>
+<p>Giving volume half the weight favors recurring complaints. It can also bury an urgent problem that just started showing up. That’s a reason to check the conversations before choosing a theme.</p>
+<h2>From a score to a punchline</h2>
+<p>For the fictional video team above, imagine a tiny first-render invoice beside a towering stack of revision bills. The opener could be <strong>“Do you budget for the first render or the fifteenth?”</strong></p>
+<p>Runware generated visuals for the prototype. We paired them with copy and an editor so a marketer could check the audience, rewrite the message or reject the joke.</p>
+<h2>Would it work?</h2>
+<p>I’d compare the same offer with and without the visual, then look at qualified replies and negative responses. We built the workflow at the hackathon. We haven’t measured campaign lift.</p><div class="links"><a href="/">← All builds</a><a href="/hound/">Read about Hound →</a></div></article></main>
+<footer><span>Abhi · Marketing engineer based in San Francisco</span><div><a href="https://growthoverflow.ai">Growth Overflow ↗</a> &nbsp; <a href="https://github.com/abhiJith11">GitHub ↗</a></div></footer>
+</body></html>

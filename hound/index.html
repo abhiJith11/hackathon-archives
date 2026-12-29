@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hound · Hackathon Archives · Growth Overflow</title>
+<link rel="stylesheet" href="/style.css"><body>
+<header><a class="brand" href="/"><svg viewBox="0 0 44 38" aria-hidden="true"><path fill="#ff6036" stroke="#191b19" stroke-width="2.5" stroke-linejoin="round" d="M3 32V4H18L23 10H38V32Z"/><path fill="#ff8256" stroke="#191b19" stroke-width="2.5" stroke-linejoin="round" d="M3 34L8 15H42L37 34Z"/><path stroke="#191b19" stroke-width="3" d="M14 22H26"/></svg>Growth Overflow</a><nav><a href="/" >Archive</a><a href="/hound/" aria-current="page">Hound</a><a href="/wedge/" >Wedge</a></nav></header>
+<main class="story" style="--color:var(--lime)"><div class="intro"><div class="eyebrow">Profound · Oct 2026</div><h1>Hound<span>.</span></h1><p>Which competitor complaints deserve a new page, and which should go to sales?</p></div><div class="art" style="--color:var(--lime)"><img src="/hound.svg" alt=""><small class="tag">Best Overall Build</small></div>
+ <article class="prose"><div class="bar"><small>By Abhi · San Francisco</small><a class="cta" href="https://abhijothilingam.substack.com/p/i-walked-into-a-hackathon-with-no">Read the original story ↗</a></div><p>I arrived at Profound’s Marketing Engineering Hackathon without a plan. Twenty minutes into exploring the sample data, I found a product that seemed to have vanished.</p>
+<p>Mixpanel offered session replay. Yet it appeared in <strong>0% of the answers</strong> to “best session replay tools” in the dataset. G2, meanwhile, earned 1,260 citations across 98 of the 200 tracked prompts in the category over 30 days.</p>
+<h2>What should a review become?</h2>
+<p>My first instinct was to write about every recurring complaint. Then I checked pricing and learning curves. Mixpanel already showed up in 85–95% of answers on those topics. I changed the job of the agent.</p>
+<div class="lab"><h3>Choose a topic</h3><p>Explore a simplified version of Hound’s decision using the hackathon findings.</p>
+<button aria-pressed="true">Session replay</button><button aria-pressed="false">Pricing</button><button aria-pressed="false">Learning curve</button>
+<div class="answer" aria-live="polite">0% visibility → Content brief. Show buyers how to replay a session in Mixpanel.</div></div>
+<script>
+const options=document.querySelectorAll('.lab button'),result=document.querySelector('.answer')
+const responses=[result.textContent,'85–95% visibility → Sales follow-up. Flag accounts with pricing concerns for review in Clay.','85–95% visibility → Sales follow-up. Draft a message about onboarding for a marketer to review.']
+options.forEach((b,i)=>b.onclick=()=>{options.forEach(o=>o.setAttribute('aria-pressed',b===o));result.textContent=responses[i]})
+</script>
+<h2>Eleven steps, one day</h2>
+<p>I used Claude Code to build an 11-step agent inside Profound. Firecrawl retrieved the G2 page that AI engines cited most. Hound compared visibility across eight AI engines, checked demand and drafted briefs, outreach and ads. A marketer approved each account and every piece of creative. Nothing sent automatically.</p>
+<h2>Six minutes to show a ten-minute run</h2>
+<p>I played back a real run while another ran live in a separate tab. The judges asked for a Figma connector for the creative step. I shipped it that afternoon.</p>
+<p>Hound won <strong>Best Overall Build</strong>. The next test would be to measure whether the new content changes prompt coverage and whether approved outreach earns qualified replies.</p><div class="links"><a href="/">← All builds</a><a href="/wedge/">Read about Wedge →</a></div></article></main>
+<footer><span>Abhi · Marketing engineer based in San Francisco</span><div><a href="https://growthoverflow.ai">Growth Overflow ↗</a> &nbsp; <a href="https://github.com/abhiJith11">GitHub ↗</a></div></footer>
+</body></html>
